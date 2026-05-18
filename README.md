@@ -1,7 +1,6 @@
 # Physics-Informed Neural Networks for Predictive Failure Analysis of Lithium-Ion Batteries in Electric Vehicles
 
 **Phase-1 Proof-of-Concept (PoC) Demo**  
-B.Tech CSE — 6th Semester Major Project
 
 ---
 
